@@ -1,4 +1,3 @@
-
 ## Overview
 
 EquipNet revolutionizes industrial equipment financing by tokenizing physical assets and enabling fractional ownership, leasing, and financing through blockchain technology. The platform transforms traditional equipment ownership models into flexible, accessible, and transparent machines-as-a-service solutions.
